@@ -1,6 +1,6 @@
 **2 CSS**
 
-2.4 Añadir CSS a nuestros ficheros
+**2.4 Añadir CSS a nuestros ficheros**
 
 
 
