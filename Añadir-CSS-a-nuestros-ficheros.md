@@ -21,6 +21,7 @@ Hola Mundo
 
 
 **2ª forma**
+
 Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
 
 ```html
