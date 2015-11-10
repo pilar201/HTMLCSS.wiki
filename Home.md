@@ -8,3 +8,4 @@
 1.  [Selector de clase](https://github.com/pilar201/HTMLCSS/wiki/Selector-de-clase)
 
 1.  [Selector de identidad](https://github.com/pilar201/HTMLCSS/wiki/Selector-de-identidad)
+1. [Selectores descendentes](https://github.com/pilar201/HTMLCSS/wiki/Selectores-descendentes)
