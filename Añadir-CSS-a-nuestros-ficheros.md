@@ -1,5 +1,7 @@
-Tres formas:
-1ª forma: dentro de la etiqueta, del  body, de una p.NO debe usarse
+1ª forma
+
+NO debe usarse
+
 <!doctype html>
 <html>
 
@@ -10,7 +12,12 @@ Tres formas:
 Hola Mundo
 </body>
 </html>
-2ª forma: en la cabecera.Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
+
+
+2ª forma
+Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
+
+
 <!doctype html>
 <html>
 
@@ -18,10 +25,11 @@ Hola Mundo
 <title>Page Title</title>
 <style>body {color: red;}</style>
 </head>
-
+<body style="color:#FF0000">
 Hola Mundo
 </body>
 </html>
+
 3ª forma
 Uso correcto para incrustar CSS
 
