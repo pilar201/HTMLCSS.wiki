@@ -1,4 +1,4 @@
-1. * [Selector de identidad](https://github.com/pilar201/HTMLCSS/wiki/Selector-de-identidad)
+1.  [Selector de identidad](https://github.com/pilar201/HTMLCSS/wiki/Selector-de-identidad)
 
 1.  [Añadir CSS a nuestros ficheros](https://github.com/pilar201/HTMLCSS/wiki/A%C3%B1adir-CSS-a-nuestros-ficheros)
 
