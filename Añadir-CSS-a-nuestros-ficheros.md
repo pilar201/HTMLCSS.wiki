@@ -38,6 +38,7 @@ Hola Mundo
 </html>
 ```
 **3ª forma**
+
 Uso correcto para incrustar CSS
 ```html
 <!doctype html>
