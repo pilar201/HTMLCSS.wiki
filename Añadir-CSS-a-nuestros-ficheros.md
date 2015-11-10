@@ -20,7 +20,7 @@ Hola Mundo
 ```
 
 
-2ª forma
+**2ª forma**
 Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
 
 ```html
@@ -36,7 +36,7 @@ Hola Mundo
 </body>
 </html>
 ```
-3ª forma
+**3ª forma**
 Uso correcto para incrustar CSS
 ```html
 <!doctype html>
