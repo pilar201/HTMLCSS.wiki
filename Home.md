@@ -1,5 +1,7 @@
-[Añadir CSS a nuestros ficheros](https://github.com/pilar201/HTMLCSS/wiki/A%C3%B1adir-CSS-a-nuestros-ficheros)
+1.  [Selector de clase](https://github.com/pilar201/HTMLCSS/wiki/Selector-de-clase)
 
-[Estructura básica de HTML](https://github.com/pilar201/HTMLCSS/wiki/Estructura-b%C3%A1sica-de-html)
+1.  [Añadir CSS a nuestros ficheros](https://github.com/pilar201/HTMLCSS/wiki/A%C3%B1adir-CSS-a-nuestros-ficheros)
 
-[CSS básico](https://github.com/pilar201/HTMLCSS/wiki/CSS-b%C3%A1sico)
+1.  [Estructura básica de HTML](https://github.com/pilar201/HTMLCSS/wiki/Estructura-b%C3%A1sica-de-html)
+
+1.  [CSS básico](https://github.com/pilar201/HTMLCSS/wiki/CSS-b%C3%A1sico)
